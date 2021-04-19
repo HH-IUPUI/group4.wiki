@@ -9,3 +9,7 @@ As per our planning, by the end of this week we all will have our personal pages
 Update from Akesha (12.04.2021)
 
 I used a template to create a style sheet called negatives.css (please let me know if that is okay; it is not a copy, and I believe I can explain the code and the changes that I made). I also updated images in the images files. I also updated the challenges.html page. Please let me know if any modifications are needed.
+
+***
+
+Hey group 4 Thanks for the report! Any problems you need help overcoming? BTW did you now you put this report in the footer of the default Home wiki page and not under the dated page? --wph
