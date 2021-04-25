@@ -11,4 +11,4 @@ I am facing a problem with web accessibility validation. It shows me the contras
 
 ***
 
-Thanks, group 2! I can actually house all the websites on my enterprises IU GitHub account so you don't need to worry. As for the contrast error, I can work with you. What pages did Wave warn you about?
+Thanks, group 2! I can actually house all the websites on my enterprises IU GitHub account so you don't need to worry. As for the contrast error, I can work with you. What pages did Wave warn you about? --William
